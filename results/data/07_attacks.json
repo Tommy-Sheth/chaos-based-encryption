@@ -1,0 +1,12 @@
+{
+  "equivalent_key_fraction": 0.498,
+  "refinement_successes": 200,
+  "refinement_trials": 200,
+  "one_map_seconds": 0.23240008900006615,
+  "one_map_ok": true,
+  "two_map_seconds": 27.885203909999973,
+  "two_map_cells_searched": 640000,
+  "two_map_full_sweep_estimate_s": 43.57063110937496,
+  "two_map_ok": true,
+  "cpu_cores": 2
+}

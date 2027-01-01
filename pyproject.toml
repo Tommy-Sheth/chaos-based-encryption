@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chaos-encryption"
+version = "1.0.0"
+description = "Chaotic dynamical systems and an experimental chaos-based cipher: a computational physics study"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = ["numpy>=1.26", "scipy>=1.11", "matplotlib>=3.8", "numba>=0.60", "cryptography>=42", "mpmath>=1.3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "jupyter", "nbconvert", "ipykernel"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

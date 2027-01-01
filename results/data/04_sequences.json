@@ -1,0 +1,164 @@
+{
+  "complexity": {
+    "logistic r=3.7": {
+      "sample entropy": 0.3674047127304605,
+      "permutation entropy": 0.4961797076132668
+    },
+    "logistic r=4": {
+      "sample entropy": 0.6429179385033829,
+      "permutation entropy": 0.68091466790485
+    },
+    "skew tent p=0.4": {
+      "sample entropy": 0.604024188355467,
+      "permutation entropy": 0.6736914213270244
+    },
+    "logistic r=3.2 (periodic)": {
+      "sample entropy": -0.0,
+      "permutation entropy": 0.14478295061395813
+    },
+    "uniform noise": {
+      "sample entropy": 2.158671226809074,
+      "permutation entropy": 0.9996676740846657
+    }
+  },
+  "bytes": {
+    "logistic, x>1/2 bits": {
+      "entropy": 7.6227939397056215,
+      "chi2": 80940.22656000001,
+      "p": 0.0,
+      "lag1": -0.006847046023824211
+    },
+    "logistic, floor(1e6 x) mod 256": {
+      "entropy": 7.998921913133072,
+      "chi2": 300.9664,
+      "p": 0.02537002913773661,
+      "lag1": 0.008703316965986313
+    },
+    "coupled logistic": {
+      "entropy": 7.9991105993293665,
+      "chi2": 246.6944,
+      "p": 0.6339155397608053,
+      "lag1": -0.0037637149263011122
+    },
+    "Henon": {
+      "entropy": 7.998947093894444,
+      "chi2": 291.52768000000003,
+      "p": 0.05759325471334229,
+      "lag1": 0.00018339667607263443
+    },
+    "Lorenz, every 20th step": {
+      "entropy": 7.999124430869517,
+      "chi2": 242.59584,
+      "p": 0.7015229342978498,
+      "lag1": 0.001480971755762864
+    },
+    "Lorenz, every step": {
+      "entropy": 7.9991933840525276,
+      "chi2": 223.19104000000002,
+      "p": 0.9253370033800257,
+      "lag1": -0.001375033757608176
+    },
+    "STL-128 (this work)": {
+      "entropy": 7.998991388754735,
+      "chi2": 279.64160000000004,
+      "p": 0.13848444133333263,
+      "lag1": 0.00010001906986652959
+    },
+    "AES-256-CTR": {
+      "entropy": 7.9991847777608704,
+      "chi2": 224.96255999999997,
+      "p": 0.9125124457509525,
+      "lag1": -0.0018023057505245881
+    }
+  },
+  "nist_pass": {
+    "logistic, x>1/2 bits": {
+      "frequency": 0.0,
+      "block frequency": 0.0,
+      "runs": 0.0,
+      "longest run": 0.93,
+      "spectral": 0.06,
+      "serial 1": 0.0,
+      "serial 2": 0.0,
+      "approx. entropy": 0.0,
+      "cumulative sums": 0.0
+    },
+    "logistic, floor(1e6 x) mod 256": {
+      "frequency": 0.99,
+      "block frequency": 0.99,
+      "runs": 0.98,
+      "longest run": 0.99,
+      "spectral": 0.99,
+      "serial 1": 0.96,
+      "serial 2": 0.97,
+      "approx. entropy": 0.99,
+      "cumulative sums": 0.98
+    },
+    "coupled logistic": {
+      "frequency": 1.0,
+      "block frequency": 1.0,
+      "runs": 0.99,
+      "longest run": 0.99,
+      "spectral": 0.97,
+      "serial 1": 0.99,
+      "serial 2": 0.99,
+      "approx. entropy": 0.99,
+      "cumulative sums": 1.0
+    },
+    "Henon": {
+      "frequency": 0.97,
+      "block frequency": 1.0,
+      "runs": 1.0,
+      "longest run": 0.99,
+      "spectral": 0.99,
+      "serial 1": 0.97,
+      "serial 2": 0.99,
+      "approx. entropy": 0.99,
+      "cumulative sums": 0.98
+    },
+    "Lorenz, every 20th step": {
+      "frequency": 1.0,
+      "block frequency": 1.0,
+      "runs": 0.98,
+      "longest run": 0.99,
+      "spectral": 0.98,
+      "serial 1": 0.98,
+      "serial 2": 0.98,
+      "approx. entropy": 1.0,
+      "cumulative sums": 1.0
+    },
+    "Lorenz, every step": {
+      "frequency": 1.0,
+      "block frequency": 0.99,
+      "runs": 0.98,
+      "longest run": 0.98,
+      "spectral": 0.99,
+      "serial 1": 0.98,
+      "serial 2": 0.99,
+      "approx. entropy": 0.98,
+      "cumulative sums": 1.0
+    },
+    "STL-128 (this work)": {
+      "frequency": 1.0,
+      "block frequency": 1.0,
+      "runs": 1.0,
+      "longest run": 1.0,
+      "spectral": 0.99,
+      "serial 1": 0.98,
+      "serial 2": 1.0,
+      "approx. entropy": 1.0,
+      "cumulative sums": 1.0
+    },
+    "AES-256-CTR": {
+      "frequency": 1.0,
+      "block frequency": 0.99,
+      "runs": 0.99,
+      "longest run": 1.0,
+      "spectral": 0.98,
+      "serial 1": 0.99,
+      "serial 2": 0.99,
+      "approx. entropy": 0.99,
+      "cumulative sums": 0.99
+    }
+  }
+}
